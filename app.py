@@ -168,3 +168,8 @@ def get_image(file_id):
  
 if __name__ == "__main__":
     app.run(port=5000, debug=True)
+
+a=10
+b=20
+c=a+b
+print(c)

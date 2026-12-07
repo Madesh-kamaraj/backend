@@ -18,7 +18,7 @@ collection = db["images"]
  
 fs = GridFSBucket(db)
  
-print("MongoDB Connected Successfully!")
+print("MongoDB Connected Successfullyy!")
  
  
 @app.route("/")
